@@ -1,0 +1,297 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0a0a0a;
+  color:#ff2b2b;
+  cursor:none;
+}
+
+/* MATRIX BACKGROUND */
+#matrix-bg{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  z-index:-2;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 10%;
+  background:rgba(0,0,0,0.8);
+  border-bottom:1px solid red;
+  z-index:1000;
+}
+
+.logo{
+  font-size:22px;
+  color:#ffffff;
+  font-weight:600;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.logo:hover{
+  transform:scale(1.2);
+  color:red;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  color:red;
+  text-decoration:none;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.nav-links a:hover{
+  transform:scale(1.2);
+  color:white;
+}
+
+/* HERO SECTION */
+#hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  padding-left:10%;
+  gap:50px;
+  margin-top:80px;
+}
+
+.hero-left{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:20px;
+}
+
+.logo-hero{
+  font-size:36px;
+  color:white;
+  font-weight:700;
+}
+
+/* HERO SOCIAL ICONS */
+.hero-social{
+  display:flex;
+  gap:25px; /* slightly bigger gap */
+}
+
+.hero-social a{
+  color:red;
+  font-size:28px; /* increased from 22px to 28px */
+  transition: transform 0.3s, color 0.3s;
+}
+
+.hero-social a:hover{
+  transform:scale(1.4); /* slightly bigger hover effect */
+  color:white;
+}
+
+/* HERO SUBTITLE */
+.hero-subtitle{
+  font-size:28px; /* increased font size */
+  color:#ff2b2b;
+  font-weight:500;
+  transition: color 0.3s;
+}
+
+/* HERO BUTTONS */
+.hero-buttons{
+  margin-top:20px;
+  display:flex;
+  gap:15px;
+}
+
+.hero-buttons .btn{
+  padding:12px 25px;
+  border-radius:8px;
+  color:white;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.hire{
+  background:red;
+}
+
+.resume{
+  border:2px solid red;
+}
+
+.hero-buttons .btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 15px red;
+}
+
+/* SECTIONS */
+section{
+  padding:120px 10%;
+  text-align:center;
+  transition: transform 0.3s, color 0.3s;
+}
+
+section h2{
+  font-size:32px;
+  margin-bottom:20px;
+  color:#ffffff;
+  transition: transform 0.3s, color 0.3s;
+}
+
+/* About Me */
+p:hover {
+  color: white;
+  text-shadow: 0 0 8px white,
+               0 0 16px white;
+  transition: 0.3s ease;
+}
+
+/* Experience Hover */
+#experience:hover h2{
+  transform:scale(1.1);
+  color:white;
+  cursor:pointer;
+}
+
+#experience .card:hover{
+  transform:translateY(-5px) scale(1.02);
+  background:rgba(255,255,255,0.1);
+  box-shadow:0 0 20px white;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+
+#experience:hover .card, 
+#experience:hover .card h3, 
+#experience:hover .card p{
+  color:white;
+}
+
+/* About, Skills, Contact heading hover */
+#about:hover h2,
+#skills:hover h2,
+#contact:hover h2,
+#experience:hover h2{
+  transform:scale(1.05);
+  color:red;
+  cursor:pointer;
+}
+
+/* SKILLS */
+.skills-container{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.skill{
+  background:rgba(255,0,0,0.05);
+  padding:25px;
+  border-radius:12px;
+  width:120px;
+  border:1px solid rgba(255,0,0,0.2);
+  transition:.3s;
+}
+
+.skill i{
+  font-size:40px;
+  color:white;
+}
+
+.skill p{
+  color:#ff2b2b;
+}
+
+.skill:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px red;
+}
+
+/* EXPERIENCE CARDS */
+.card{
+  background:rgba(255,0,0,0.05);
+  padding:25px;
+  margin:20px auto;
+  max-width:500px;
+  border-radius:12px;
+}
+
+.card h3{
+  color:#ff2b2b;
+  transition: color 0.3s;
+}
+
+/* CONTACT FORM */
+form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input,textarea{
+  padding:12px;
+  border-radius:8px;
+  border:1px solid rgba(255,0,0,0.3);
+  background:#0a0a0a;
+  color:white;
+}
+
+.send-btn{
+  background:red;
+  border:none;
+  padding:14px;
+  color:white;
+  border-radius:8px;
+  transition:.3s;
+}
+
+.send-btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px red;
+}
+
+/* CURSOR */
+.cursor-dot{
+  width:8px;
+  height:8px;
+  background:red;
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+  z-index:999;
+}
+
+.cursor-ring{
+  width:35px;
+  height:35px;
+  border:2px solid red;
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+  z-index:999;
+  box-shadow:0 0 10px red;
+}
